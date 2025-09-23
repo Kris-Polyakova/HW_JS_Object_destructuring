@@ -4,4 +4,4 @@ export function getSpecialAttacks(object) {
   return rest.map(({ id, name, icon, description = 'Описание недоступно' }) => ({
     id, name, icon, description
   }));
-};
+}
